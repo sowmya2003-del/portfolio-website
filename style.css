@@ -1,0 +1,14 @@
+#about {
+    background-color: #eef6ff;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 8px;
+}
+#about h2{
+    color: #004080;
+}
+#about p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #333;
+}
