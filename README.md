@@ -21,4 +21,4 @@ This portfolio is hosted using **GitHub Pages**.
 
 ## 📬 Contact
 - Email: hssowmya81@gmail.com  
-- LinkedIn: [Sowmya H S](https
+- LinkedIn: [Sowmya H S](https://www.linkedin.com/in/sowmya-h-s-6a655724)
